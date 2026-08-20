@@ -6,12 +6,6 @@
 
 ![自动标注界面预览](docs/images/demo-preview.jpg)
 
-## 演示视频
-
-[▶ 查看“自动标注demo.mp4”](docs/自动标注demo.mp4)
-
-“自动标注demo.mp4”是本项目执行自动化标注时的一个简单展示视频，演示了图片读取、SAM3 语义检测、目标框预览和 VOC XML 保存过程。
-
 ## 主要功能
 
 - 支持选择单张图片。
@@ -40,8 +34,7 @@
 │   ├── README.md                           # 权重下载说明
 │   └── sam3.pt                             # 本地权重，不上传 GitHub
 ├── docs/
-│   ├── images/demo-preview.jpg             # README 预览图
-│   └── 自动标注demo.mp4                     # 自动标注展示视频
+│   └── images/demo-preview.jpg             # README 预览图
 ├── .runtime/                               # 本地运行计数器，不上传 GitHub
 ├── requirements.txt
 ├── .gitignore
