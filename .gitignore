@@ -1,0 +1,47 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual environments and IDE files
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Runtime state and generated output
+.runtime/
+video_counter.json
+image_counter.json
+outputs/
+output/
+runs/
+annotations/
+
+# Local datasets
+data/
+datasets/
+之江数据*/
+
+# Model weights: GitHub does not accept the 3+ GB SAM3 checkpoint
+models/*
+!models/README.md
+sam3.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Upstream SAM3 demo assets are not required by this application
+/assets/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
