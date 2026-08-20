@@ -41,6 +41,9 @@ sam3.pt
 # Upstream SAM3 demo assets are not required by this application
 /assets/
 
+# Local demo video (not uploaded to GitHub)
+/docs/自动标注demo.mp4
+
 # OS files
 .DS_Store
 Thumbs.db
